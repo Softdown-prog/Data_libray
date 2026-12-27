@@ -71,3 +71,7 @@ nativos reais para Python, JavaScript, Go, Rust, C++20, HTML5 e CSS.
 Os gates de frameworks ainda dependem de compiladores/Chromium isolados;
 preflight aprovado não representa validação de runtime ou deploy.
 Consulte [SAC Multistack](docs/SAC_MULTISTACK.md) e a [issue #62](https://github.com/Softdown-prog/Data_libray/issues/62).
+
+## Contato para licenciamento
+
+Para consultas sobre licenciamento de materiais de titularidade da Softdown, escreva para **softloady@gmail.com**. As licenças e permissões existentes permanecem inalteradas.
